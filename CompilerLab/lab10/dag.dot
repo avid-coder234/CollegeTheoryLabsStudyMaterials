@@ -1,0 +1,14 @@
+digraph DAG {
+  node [shape=circle, style=filled, color=lightblue];
+  1 [label="a\nV1"];
+  2 [label="b\nV2"];
+  3 [label="+\nV3"];
+  3 -> 1;
+  3 -> 2;
+  4 [label="+\nV4"];
+  4 -> 3;
+  4 -> 1;
+  5 [label="+\nV5"];
+  5 -> 4;
+  5 -> 2;
+}

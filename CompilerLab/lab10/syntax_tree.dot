@@ -1,0 +1,14 @@
+digraph SyntaxTree {
+  node [shape=circle, style=filled, color=lightgreen];
+  "0x10e7b08" [label="+"];
+  "0x10e7b08" -> "0x10e7ae0";
+  "0x10e7ae0" [label="a"];
+  "0x10e7b08" -> "0x10e7fc0";
+  "0x10e7fc0" [label="-"];
+  "0x10e7fc0" -> "0x10e7f98";
+  "0x10e7f98" [label="+"];
+  "0x10e7f98" -> "0x10e7f18";
+  "0x10e7f18" [label="b"];
+  "0x10e7f98" -> "0x10e7f70";
+  "0x10e7f70" [label="c"];
+}
